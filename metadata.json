@@ -1,0 +1,6 @@
+{
+  "name": "Kumo — Matcha Strawberry Latte",
+  "description": "An interactive 3D scroll showcase for Kumo matcha-strawberry cloud latte.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
